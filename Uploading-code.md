@@ -1,6 +1,6 @@
 ## How to upload code to the ESP32 TouchDown
 
-There a not much differences between an ESP32 DevKitC and the ESP32 TouchDown when it comes to uploading code. That means that you can select an ESP32 DevKitC when uploading. There is an auto-reset circuit on the board, so you do not need to press any buttons, just hit upload and the board will do the rest.
+There are not a lot of differences between an ESP32 DevKitC and the ESP32 TouchDown when it comes to uploading code. That means that you can select an ESP32 DevKitC when uploading. There is an auto-reset circuit on the board, so you do not need to press any buttons, just hit upload and the board will do the rest.
 
 Board settings in the Arduino IDE:
 ![Arduino IDE board settings](http://www.dustinwatts.nl/ESP32-TouchDown/docs/board_settings.png)
