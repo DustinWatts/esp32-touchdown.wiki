@@ -15,6 +15,42 @@ TFT_RESET is pretty self-explanatory. DC_RS is the Data/Command pin of the scree
 
 Speaking of libraries. For the display I like to use [TFT_eSPI](https://github.com/Bodmer/TFT_eSPI) by Bodmer. This is a well maintained and easy to use library. The only thing to keep in mind is that you have to change the `User_Setup.h` file to match that of your screen. An example configuration is included in this repository.
 
+If you are going to use the Touch class that comes with the TFT_eSPI library, a TOUCH_CS has to be defined. Although that is not used. So you can choose any pin you like, just make sure it is defined. A very stripped down version of a User_Setup.h can be:
+
+```
+// Define the driver to be used:
+#define ILI9488_DRIVER 
+
+// Define the pins that are used:
+#define TFT_MOSI 23
+#define TFT_SCLK 18
+#define TFT_CS   15
+#define TFT_DC    2
+#define TFT_RST   4
+
+// By default the backlight is connected to 3V3. If you want control over the backlight,
+// you have to change the solder bridge on the back.
+#define TFT_BL   32
+#define TFT_BACKLIGHT_ON HIGH
+
+// Although the pin is not used, we need the Touch class:
+#define TOUCH_CS 21
+
+// Font loading is optional.
+#define LOAD_GLCD 
+#define LOAD_FONT2
+#define LOAD_FONT4
+#define LOAD_FONT6
+#define LOAD_FONT7
+#define LOAD_FONT8
+#define LOAD_GFXFF
+#define SMOOTH_FONT
+
+// We need to define the SPI frequency:
+#define SPI_FREQUENCY  27000000
+```
+
+
 ## Touch
 
 The Touch Controller used is an FT6236. The FT6236 uses I2C and has address 0x38. The I2C pins on the ESP32 TouchDown are:
