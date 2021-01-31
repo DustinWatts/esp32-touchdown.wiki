@@ -50,6 +50,9 @@ If you are going to use the Touch class that comes with the TFT_eSPI library, a 
 #define SPI_FREQUENCY  27000000
 ```
 
+As mentioned in the configuration above, if you want control over the backlight in your program, you have to change the jumper from 3V3 to GPIO32:
+
+![TFT Backlight Select](http://www.dustinwatts.nl/ESP32-TouchDown/backlight_select.png)
 
 ## Touch
 
@@ -62,4 +65,12 @@ The FT6236 also has an interrupt pin that can be used:
 
 * GPIO27 -> IRQ
 
-To make it easy to interface with it, I have created a library for it: [FT6236](https://github.com/DustinWatts/FT6236). Examples of how to use the library are included in the `Examples` folder. I've included comments in each example that hopefully show you how you can easily use the library.
+To make it easy to interface with it, I have created a library for it: [FT6236](https://github.com/DustinWatts/FT6236). Examples of how to use the library are included in the `Examples` folder. I've included comments in each example that hopefully show you how you can easily use the library. To get touch coordinates, you basically have to do two simple operations. The first is check if there was a touch, then get the coordinates.
+
+```
+if (ts.touched()){
+   TS_Point p = ts.getPoint();
+}
+```
+
+Now `p.x` and `p.y` contain the X and Y coordinates of the touch point. Keep in mind that the normal mode for the screen is in portrait mode, so in landscape mode, the x-axis is the y-axis and the x-axis is the y-axis. You will have to flip things around to get the correct point. You can see this process being used in the examples, so I encourage you to take a look at those!
