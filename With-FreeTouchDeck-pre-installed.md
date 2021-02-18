@@ -18,7 +18,7 @@ To set your WiFi SSID you type for example `setssid mywifissid`, hit enter, and 
 ![After boot](http://www.dustinwatts.nl/ESP32-TouchDown/setssid.png)
 To set the password you type for example `setpassword mysecretpassword`, hit enter, and the output will show that the Password is set:
 ![After boot](http://www.dustinwatts.nl/ESP32-TouchDown/setpassword.png)
-By default, the WiFi mode is Station. Meaning it will connect your WiFi network. You can also change the WiFi mode and have FreeTouchDeck set up it's own Access Point to which you then can connect. To do this choose a network SSID and password and set them like shown above. After this step you can change the mode by typing `setwifimode WIFI_AP`, hit enter and the output now shows that the WiFi mode is now Access Point. In this case the AP will have the SSID _mywifissid_ with password _mysecretpassword_:
+By default, the WiFi mode is Station. Meaning it will connect your WiFi network. You can also change the WiFi mode and have FreeTouchDeck set up it's own Access Point to which you then can connect. To do this, choose a network SSID and password and set them like shown above. After this step you can change the mode by typing `setwifimode WIFI_AP`, hit enter and the output now shows that the WiFi mode is now Access Point. In this case the AP will have the SSID _mywifissid_ with password _mysecretpassword_:
 ![After boot](http://www.dustinwatts.nl/ESP32-TouchDown/wifi_mode.png)
 
 That's it! You are done. Your WiFi is now configured and you can use the configurator to customize your FreeTouchDeck!
