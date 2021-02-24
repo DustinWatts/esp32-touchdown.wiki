@@ -1,4 +1,4 @@
-## If you bought your screen with FreeTouchDeck pre-installed ##
+## If you bought your ESP32 TOuchDown with FreeTouchDeck pre-installed ##
 
 On Tindie you have the option to have the lasted version of FreeTouchDeck ([https://github.com/DustinWatts/FreeTouchDeck](https://github.com/DustinWatts/FreeTouchDeck)) pre-installed. Before you can use the configurator (which uses WiFi), you will have to set up the WiFi connection. This can be done via a serial connection (for example the Serial Monitor in Arduino IDE).
 
