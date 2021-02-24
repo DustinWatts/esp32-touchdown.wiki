@@ -10,7 +10,7 @@ There are a few command you can send:
 
 `setwifimode <WIFI_STA> or <WIFI_AP>`
 
-The serial connection on FreeTouchDeck uses a baud rate of 9600.
+The serial connection on FreeTouchDeck uses a baud rate of 9600. Also make sure line endings are set to "No line ending"
 
 Once FreeTouchDeck is booted the serial monitor will look something like this:
 ![After boot](http://www.dustinwatts.nl/ESP32-TouchDown/after_boot.png)
