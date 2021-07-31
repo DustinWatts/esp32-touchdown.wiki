@@ -1,10 +1,10 @@
 ## If you bought your ESP32 TouchDown with FreeTouchDeck pre-installed ##
 
-On Tindie you have the option to have the lasted version of FreeTouchDeck ([https://github.com/DustinWatts/FreeTouchDeck](https://github.com/DustinWatts/FreeTouchDeck)) pre-installed. The configurator uses WiFi only when in configuration mode. If there is no SSID of password provided, FreeTouchDeck will create one to which you can connect. 
+On Tindie you have the option to have the lasted version of FreeTouchDeck ([https://github.com/DustinWatts/FreeTouchDeck](https://github.com/DustinWatts/FreeTouchDeck)) pre-installed. **The configurator uses WiFi only when in configuration mode. If there is no SSID of password provided, FreeTouchDeck will create one to which you can connect.**
 
-You can setup the FreeTouchDeck to uses your SSID. You can do this in the configurator or by using serial:
+You can setup the FreeTouchDeck to use your SSID. You can do this in the configurator. 
 
-There are a few command you can send:
+I wish to do this by using serial, there are a few command you can send:
 
 `setssid <SSID>`
 
@@ -12,7 +12,7 @@ There are a few command you can send:
 
 `setwifimode <WIFI_STA> or <WIFI_AP>`
 
-The serial connection on FreeTouchDeck uses a baud rate of 115200. Also make sure line endings are set to "No line ending"
+The serial connection on FreeTouchDeck uses a baud rate of **115200** (screenshots show the old BAUD rate). Also make sure line endings are set to "No line ending"
 
 Once FreeTouchDeck is booted the serial monitor will look something like this:
 ![After boot](http://www.dustinwatts.nl/ESP32-TouchDown/after_boot.png)
