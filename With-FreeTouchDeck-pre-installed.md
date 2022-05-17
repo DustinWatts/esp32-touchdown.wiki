@@ -1,16 +1,22 @@
 ## If you bought your ESP32 TouchDown with FreeTouchDeck pre-installed ##
 
-On Tindie you have the option to have the lasted version of FreeTouchDeck ([https://github.com/DustinWatts/FreeTouchDeck](https://github.com/DustinWatts/FreeTouchDeck)) pre-installed. **The configurator uses WiFi only when in configuration mode. If there is no SSID of password provided, FreeTouchDeck will create one to which you can connect.**
+On Tindie all ESP32 TouchDowns come preloaded with the lasted stable release of FreeTouchDeck ([https://github.com/DustinWatts/FreeTouchDeck](https://github.com/DustinWatts/FreeTouchDeck)) pre-installed. There are two ways to get to the Confgurator, where you can set up your FreeTouchDeck. 
 
-You can setup the FreeTouchDeck to use your SSID. You can do this in the configurator. 
+**Please note that the configurator is only started only when in configuration mode (_on FreeTouchDeck Settings/WiFi_). The rest of the time WiFi is turned off**
 
-I wish to do this by using serial, there are a few command you can send:
+### First method ###
+
+The first is with FreeTouchDeck in AP (Access Point) mode. This is default. When you go to setting and click the WiFi logo, FreeTouchDeck starts an AP. Once you connect to the AP, go to `192.168.4.1`. In the WiFi section you can fill in your WiFi details. Next boot, the configurator uses your network and you can connect to it by going to `freetouchdeck.local`.
+
+### Second method ###
+
+The other option is to set your WiFi detail using serial commands. I wish to do this by using serial, there are a few command you can send:
 
 `setssid <SSID>`
 
 `setpassword <PASSWORD>`
 
-`setwifimode <WIFI_STA> or <WIFI_AP>`
+`setwifimode <WIFI_STA> or <WIFI_AP>` **_Don't forget to change this to WIFI_STA, other wise it will start it's own network instead of joining yours_**
 
 The serial connection on FreeTouchDeck uses a baud rate of **115200** (screenshots show the old BAUD rate). Also make sure line endings are set to **"No line ending"**
 
